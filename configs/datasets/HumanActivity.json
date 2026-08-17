@@ -1,0 +1,6 @@
+{
+  "data_format": "sparse",
+  "data_path": "datasets/processed/HumanActivity/HumanActivity_sparse.parquet",
+  "n_variables": 12,
+  "root_path": "${ITSF_ROOT}"
+}

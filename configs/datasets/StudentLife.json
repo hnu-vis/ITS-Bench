@@ -1,0 +1,6 @@
+{
+  "data_format": "sparse",
+  "data_path": "datasets/processed/StudentLife/StudentLife_sparse.parquet",
+  "n_variables": 9,
+  "root_path": "${ITSF_ROOT}"
+}

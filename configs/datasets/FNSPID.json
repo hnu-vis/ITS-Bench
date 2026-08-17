@@ -1,0 +1,6 @@
+{
+  "data_format": "wide",
+  "data_path": "datasets/processed/FNSPID/FNSPID.parquet",
+  "n_variables": 6,
+  "root_path": "${ITSF_ROOT}"
+}

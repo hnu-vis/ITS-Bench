@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+benchmark_runs/
+outputs/
+results/raw/
+results/figures/
+experiment_status.csv
+experiment_status.json

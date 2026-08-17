@@ -1,0 +1,6 @@
+{
+  "data_format": "sparse",
+  "data_path": "datasets/processed/USHCN_DeBrouwer2019/USHCN_DeBrouwer2019_sparse.parquet",
+  "n_variables": 5,
+  "root_path": "${ITSF_ROOT}"
+}

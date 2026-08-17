@@ -1,0 +1,6 @@
+{
+  "data_format": "wide",
+  "data_path": "datasets/processed/GDELT/GDELT.parquet",
+  "n_variables": 5,
+  "root_path": "${ITSF_ROOT}"
+}
